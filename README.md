@@ -1,104 +1,159 @@
 <h1 align="center">Hi 👋, I'm Sonu Saw</h1>
-<h3 align="center">Full Stack Java Developer | Spring Boot | React | MySQL</h3>
+
+<h3 align="center">
+Full Stack Java Developer | Spring Boot | React | Java
+</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=24&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Full+Stack+Java+Developer;Spring+Boot+%7C+React+Developer;Problem+Solver;Always+Learning+New+Technologies" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=700&lines=Full+Stack+Java+Developer;Spring+Boot+Developer;React+Developer;Problem+Solver;Always+Learning+New+Technologies" />
 </p>
 
 ---
 
-## 👨‍💻 About Me
+# 👨‍💻 About Me
 
-- 🎓 B.Tech in Computer Science & IT, KL University
-- 💻 Passionate Full Stack Java Developer
-- 🌱 Currently learning Spring Boot, React and System Design
-- 🚀 Building scalable web applications
-- 📍 India
+🎓 B.Tech in Computer Science & Information Technology, KL University
+
+💻 Passionate Full Stack Java Developer
+
+🚀 Interested in Backend Development & System Design
+
+🌱 Currently learning Spring Boot, React, Microservices & DSA
+
+📍 India
 
 ---
 
-## 🚀 Tech Stack
+# 🚀 Tech Stack
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,react,js,html,css,tailwind,mysql,git,github,vscode,vite&perline=6" />
+<img src="https://skillicons.dev/icons?i=java,spring,react,js,html,css,tailwind,mysql,git,github,vscode,vite,postman&perline=6"/>
 
 </p>
 
 ---
 
-## 🌟 Featured Projects
+# 🌟 Featured Projects
 
-### 🏆 TeamUp
-A sports matchmaking and turf booking platform.
+## 🏆 TeamUp
 
-**Tech Stack**
+A Full Stack Sports Matchmaking & Turf Booking Platform.
+
+### Features
+
+- 🔐 JWT Authentication
+- 👥 Team Matchmaking
+- ⚽ Turf Booking
+- 📧 Email Verification
+- 🔒 Secure REST APIs
+- 💳 Booking Management
+
+**Tech Used**
+
+- Java
 - Spring Boot
 - React
 - MySQL
-- JWT Authentication
-- REST APIs
+- JWT
+- REST API
 
 ---
 
-### 💼 Portfolio Website
+## 💼 Portfolio Website
 
-A modern responsive portfolio showcasing my projects and skills.
-
----
-
-### 📚 Java DSA
-
-Solutions to Data Structures & Algorithms problems in Java.
+Modern responsive portfolio showcasing projects, skills and achievements.
 
 ---
 
-## 📊 GitHub Stats
+## 📚 Java DSA
+
+Collection of Java Data Structures & Algorithms solutions.
+
+---
+
+# 📊 GitHub Stats
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=SonuSaw2005&show_icons=true&theme=tokyonight"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=SonuSaw2005&show_icons=true&theme=github_dark&hide_border=true"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SonuSaw2005&layout=compact&theme=tokyonight"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SonuSaw2005&layout=compact&theme=github_dark&hide_border=true"/>
 
 </p>
 
 ---
 
-## 🔥 GitHub Streak
+# 🔥 GitHub Streak
 
 <p align="center">
 
-<img src="https://streak-stats.demolab.com?user=SonuSaw2005&theme=tokyonight"/>
+<img src="https://streak-stats.demolab.com?user=SonuSaw2005&theme=github-dark&hide_border=true"/>
 
 </p>
 
 ---
 
-## 🏆 GitHub Trophies
+# 🏆 GitHub Trophies
 
 <p align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=SonuSaw2005&theme=tokyonight&row=1&column=6"/>
+<img src="https://github-profile-trophy.vercel.app/?username=SonuSaw2005&theme=algolia&no-frame=true&margin-w=15"/>
 
 </p>
 
 ---
 
-## 🌐 Connect With Me
+# 📈 Contribution Graph
 
-<p align="left">
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SonuSaw2005&theme=github-dark"/>
+
+</p>
+
+---
+
+# 📫 Connect With Me
+
+<p align="center">
 
 <a href="https://github.com/SonuSaw2005">
 <img src="https://skillicons.dev/icons?i=github"/>
+</a>
+
+&nbsp;&nbsp;
+
+<a href="mailto:YOUR_EMAIL@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail"/>
+</a>
+
+&nbsp;&nbsp;
+
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN/">
+<img src="https://skillicons.dev/icons?i=linkedin"/>
 </a>
 
 </p>
 
 ---
 
+# 💡 Quote
+
+> "Code. Learn. Build. Repeat."
+
+---
+
 <p align="center">
 
-⭐ Thanks for visiting my profile!
+<img src="https://komarev.com/ghpvc/?username=SonuSaw2005&label=Profile%20Views&color=0e75b6&style=flat"/>
 
 </p>
+
+---
+
+<h3 align="center">
+
+⭐ Thanks for visiting my profile ⭐
+
+</h3>

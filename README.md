@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Sonu Saw</h1>
 
 <h3 align="center">
-Full Stack Java Developer |  AI-Engineer | Spring Boot | React | Java
+Full Stack Java Developer | AI Engineer | Spring Boot | React | Java
 </h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=700&lines=Full+Stack+Java+Developer;Spring+Boot+Developer;React+Developer;Problem+Solver;Always+Learning+New+Technologies" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=700&lines=Full+Stack+Java+Developer;AI+Engineer;Spring+Boot+%26+React+Developer;Backend+%26+System+Design+Enthusiast;Problem+Solver" />
 </p>
 
 ---
@@ -14,11 +14,11 @@ Full Stack Java Developer |  AI-Engineer | Spring Boot | React | Java
 
 🎓 B.Tech in Computer Science & Information Technology, KL University
 
-💻 Passionate Full Stack Java Developer
+💻 Full Stack Java Developer & AI Engineer
 
-🚀 Interested in Backend Development & System Design
+🚀 Interested in Backend Development, AI Applications & System Design
 
-🌱 Currently learning Spring Boot, React, Microservices & DSA
+🌱 Building with Spring Boot, React, Microservices, Docker & LLMs
 
 📍 India
 
@@ -28,13 +28,36 @@ Full Stack Java Developer |  AI-Engineer | Spring Boot | React | Java
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,react,js,html,css,tailwind,mysql,git,github,vscode,vite,postman&perline=6"/>
+<img src="https://skillicons.dev/icons?i=java,spring,react,js,html,css,tailwind,mysql,docker,git,github,vscode,vite,postman&perline=7"/>
 
 </p>
 
 ---
 
 # 🌟 Featured Projects
+
+## 🤖 Hire Wise AI
+
+An evidence-backed candidate evaluation and adaptive AI interview platform built to replace black-box ATS keyword filters with explainable hiring signals.
+
+### Features
+
+- 📄 Semantic Resume Parsing & Skill Mapping
+- 🎯 Evidence-Backed Fit Scoring & Gap Analysis
+- 🎙️ Adaptive Technical & Behavioral Mock Interviews
+- 📊 Structured Rubric Grading & Actionable Feedback
+- 🔒 Secure REST APIs & Role-Based Workflows
+
+**Tech Used**
+
+- Java
+- Spring Boot
+- React
+- LLM / AI APIs
+- MySQL
+- REST API
+
+---
 
 ## 🏆 TeamUp
 
@@ -62,7 +85,7 @@ A Full Stack Sports Matchmaking & Turf Booking Platform.
 
 ## 💼 Portfolio Website
 
-Modern responsive portfolio showcasing projects, skills and achievements.
+Modern responsive portfolio showcasing projects, skills, and achievements.
 
 ---
 
@@ -124,13 +147,13 @@ Collection of Java Data Structures & Algorithms solutions.
 
 &nbsp;&nbsp;
 
-<a href="mailto:YOUR_EMAIL@gmail.com">
+<a href="mailto:sonusurendrasaw30@gmail.com">
 <img src="https://skillicons.dev/icons?i=gmail"/>
 </a>
 
 &nbsp;&nbsp;
 
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN/">
+<a href="https://www.linkedin.com/in/sonu-saw-9012122aa/">
 <img src="https://skillicons.dev/icons?i=linkedin"/>
 </a>
 

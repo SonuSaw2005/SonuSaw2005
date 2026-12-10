@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Sonu Saw</h1>
 
 <h3 align="center">
-Full Stack Java Developer | Spring Boot | React | Java
+Full Stack Java Developer |  AI-Engineer | Spring Boot | React | Java
 </h3>
 
 <p align="center">
